@@ -1,0 +1,15 @@
+Job Title: AI Engineer
+
+We are seeking a talented AI Engineer to join our team.
+
+Requirements:
+- Strong proficiency in Python and SQL.
+- Experience with Deep Learning frameworks like PyTorch or TensorFlow.
+- Knowledge of NLP concepts and libraries (Spacy, HuggingFace).
+- Experience with Cloud platforms (AWS or Azure).
+- Familiarity with MLOps tools like Docker and Kubernetes.
+- Understanding of CI/CD pipelines.
+
+Nice to have:
+- Experience with Large Language Models (LLM).
+- Knowledge of Graph Neural Networks.
